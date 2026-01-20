@@ -31,7 +31,7 @@
                             href="{{ url('/dashboard') }}"
                             class="inline-block px-5 py-1.5 dark:text-[#EDEDEC] border-[#19140035] hover:border-[#1915014a] border text-[#1b1b18] dark:border-[#3E3E3A] dark:hover:border-[#62605b] rounded-sm text-sm leading-normal"
                         >
-                            Dashboard
+                            Личный Кабинет
                         </a>
                     @else
                         <a
@@ -61,6 +61,9 @@
                         <h3>{{$tour->title}}</h3>
                         <p>{{$tour->date}}</p>
                         <p>{{$tour->cost}}</p>
+                        @auth
+                            <a class="flex bg-[#ffffff] text-[#181818] hover:bg-[#979797] hover:border-[#3a3a3a4a] hover:text-[#ffffff] border items-center justify-center border-1  border-[#353535]" href="{{route('orders.create')}}">Забронировать</a>
+                        @endauth
                     </div>
                 @endforeach
              </div>
