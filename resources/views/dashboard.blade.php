@@ -10,7 +10,7 @@
             <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
                 <div class="p-6 text-gray-900">
                     @foreach ($orders as $order )
-                        <div class="mt-[20px]">
+                        <div class="mt-[20px] border-b border-[#f2f2f7] pb-[10px]">
                             <p class="text-[#6b6b6b]">Дата тура:<time> {{$order->tour->date}}</time></p>
                             <p>Название тура: {{$order->tour->title}}</p>
                             <p>Количество мест: {{$order->count}}</p>
