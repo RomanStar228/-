@@ -16,6 +16,9 @@ export default {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
             },
         },
+        color: {
+            'gray-100' : '#2c2d7c'
+        },
     },
 
     plugins: [forms],
